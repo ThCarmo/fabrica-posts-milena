@@ -1,0 +1,300 @@
+{
+  "lote": "lote-01",
+  "criado": "06/12/2026",
+  "nota": "Lote 01, feito em 06/12/2026: 12 posts para cerca de duas semanas (6 carrosséis, 4 roteiros de Reels e 2 imagens), nos seus pilares e com os temas de fim de ano.",
+  "assinatura": "Milena Batistela · Nutricionista · CRN-8 19260",
+  "selo_topo": "Nutrição da mulher",
+  "posts": [
+    {
+      "id": "01",
+      "formato": "carrossel",
+      "pilar": "Educativo · comportamento",
+      "titulo": "Ceia de Natal sem culpa",
+      "sugestao_data": "entre 15 e 20/12",
+      "slides": [
+        {"tipo": "capa", "olho": "Fim de ano", "titulo": "Ceia de Natal *sem culpa*", "sub": "5 combinados para fazer com você mesma antes de sentar à mesa."},
+        {"tipo": "texto", "titulo": "Antes de tudo", "corpo": "Uma noite não desfaz o que você construiu no ano inteiro.\n\nO que pesa de verdade é o *'já que'*: já que comi, já que estraguei, já que é dezembro."},
+        {"tipo": "lista", "titulo": "Os combinados", "itens": [
+          "<strong>Não chegue com fome de um dia inteiro.</strong> Pular refeição para 'guardar espaço' costuma terminar em exagero.",
+          "<strong>Olhe a mesa toda antes de se servir.</strong> Escolha o que você realmente gosta, não o que só está ali.",
+          "<strong>Monte um prato, sente e coma devagar.</strong> Beliscar em pé faz perder a conta e o sabor."
+        ]},
+        {"tipo": "lista", "titulo": "E mais dois", "inicio": 4, "itens": [
+          "<strong>Sobremesa faz parte.</strong> Sirva a sua porção e aproveite, sem negociar com a culpa.",
+          "<strong>No dia 25, volte ao normal.</strong> Sem jejum de compensação e sem treino de castigo: água, comida de verdade e rotina."
+        ]},
+        {"tipo": "cta", "titulo": "Quer chegar em janeiro sem recomeçar do zero?", "corpo": "Atendo em Cascavel e online para todo o Brasil.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "Dezembro chega e, junto com ele, aquela conversa interna: 'vou me controlar', 'depois eu compenso', 'em janeiro eu resolvo'.\n\nA ceia não é o problema. O problema é transformar duas noites em um mês inteiro de 'já que'.\n\nSalva estes 5 combinados e relê antes de sentar à mesa. 🍊\n\nE me conta: qual é o prato da ceia que você não abre mão?",
+      "hashtags": "#nutricionistadamulher #saudedamulher #ceiadenatal #comersemculpa #comportamentoalimentar #reeducacaoalimentar #nutricionistacascavel",
+      "conferir": ["Se os 5 combinados batem com o que você orienta no consultório."],
+      "fontes": ["Orientação de comportamento alimentar, sem dado numérico. Não cita estudo."]
+    },
+    {
+      "id": "02",
+      "formato": "carrossel",
+      "pilar": "Educativo · hormônios",
+      "titulo": "Por que a fome aumenta antes da menstruação",
+      "sugestao_data": "qualquer terça ou quinta",
+      "slides": [
+        {"tipo": "capa", "olho": "Ciclo e apetite", "titulo": "Por que a fome *aumenta* antes da menstruação", "sub": "Não é falta de força de vontade."},
+        {"tipo": "texto", "titulo": "O que acontece no corpo", "corpo": "Na fase lútea, os dias entre a ovulação e a menstruação, a progesterona sobe.\n\nPara muitas mulheres, o apetite aumenta nesse período. A vontade de doce e de carboidrato também."},
+        {"tipo": "texto", "titulo": "E não é impressão", "corpo": "Estudos indicam que o gasto de energia em repouso sobe *um pouco* nessa fase.\n\nA diferença é pequena, mas o corpo sente. Brigar com essa fome costuma piorar o quadro."},
+        {"tipo": "lista", "titulo": "O que ajuda na prática", "itens": [
+          "<strong>Não corte refeições.</strong> Fome acumulada vira exagero à noite.",
+          "<strong>Proteína e fibra em todas as refeições,</strong> para a saciedade durar mais.",
+          "<strong>Inclua o doce que você gosta.</strong> Planejado pesa menos do que escondido.",
+          "<strong>Cuide do sono e da água.</strong> Noite mal dormida aumenta a fome no dia seguinte."
+        ]},
+        {"tipo": "texto", "titulo": "Quando investigar", "corpo": "Compulsão frequente, TPM que atrapalha a rotina ou ciclo muito irregular merecem avaliação.\n\nConverse com a sua ginecologista e com a sua nutricionista."},
+        {"tipo": "cta", "titulo": "Seu plano pode acompanhar o seu ciclo", "corpo": "Atendo em Cascavel e online para todo o Brasil.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "Se toda vez, uns dias antes de menstruar, você sente que 'perdeu o controle' da alimentação: respira. Isso tem explicação e não tem nada a ver com fraqueza.\n\nO corpo muda ao longo do ciclo, e o apetite muda junto. Quando a gente entende isso, para de brigar com a fome e começa a se planejar para ela.\n\nManda para aquela amiga que vive dizendo que a TPM acaba com a dieta dela. 🍊",
+      "hashtags": "#saudedamulher #nutricionistadamulher #tpm #ciclomenstrual #saudehormonal #nutricaofeminina #hormonios #nutricionistacascavel",
+      "conferir": [
+        "A frase sobre o gasto de energia subir um pouco na fase lútea: citei de memória, confira no estudo antes de postar.",
+        "Se prefere dizer 'progesterona sobe' de outro jeito."
+      ],
+      "fontes": [
+        "Benton, Hutchins e Dawes. Effect of menstrual cycle on resting metabolism: a systematic review and meta-analysis. PLoS One, 2020 (citado de memória: efeito pequeno, a conferir)."
+      ]
+    },
+    {
+      "id": "03",
+      "formato": "carrossel",
+      "pilar": "Educativo · mito ou verdade",
+      "titulo": "Comer à noite engorda?",
+      "sugestao_data": "qualquer terça ou quinta",
+      "selo_topo": "Mito ou verdade",
+      "slides": [
+        {"tipo": "capa", "olho": "Mito ou verdade", "titulo": "Comer à noite *engorda*?", "sub": "A resposta honesta tem três partes."},
+        {"tipo": "mito", "rotulo": "Mito", "frase": "O relógio não engorda ninguém", "corpo": "O que conta é o total do dia e a qualidade do que você come.\n\nO jantar não vale mais calorias do que o almoço."},
+        {"tipo": "mito", "rotulo": "Depende", "frase": "Mas a noite tem armadilhas", "corpo": "É quando chegam o cansaço, a tela e a fome acumulada de um dia mal alimentado.\n\nNessa hora a gente come mais e escolhe pior."},
+        {"tipo": "mito", "rotulo": "Verdade", "frase": "Refeição pesada perto de dormir atrapalha o sono", "corpo": "E dormir mal aumenta a fome no dia seguinte.\n\nSe puder, jante algumas horas antes de deitar."},
+        {"tipo": "lista", "titulo": "Jantar que funciona", "itens": [
+          "<strong>Coma bem durante o dia,</strong> para não chegar faminta à noite.",
+          "<strong>Prato completo:</strong> proteína, legumes e um carboidrato.",
+          "<strong>Jantar não precisa ser sopa nem salada.</strong> Precisa ser comida."
+        ]},
+        {"tipo": "cta", "titulo": "Quer um plano que caiba na sua rotina?", "corpo": "Atendo em Cascavel e online para todo o Brasil.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "'Depois das 18h não como mais nada.' Quem nunca tentou?\n\nA verdade é menos dramática: não é a hora que engorda. É o conjunto do dia, e principalmente o que acontece quando a gente passa o dia comendo pouco e chega à noite com fome de leão.\n\nSalva para lembrar na próxima vez que alguém disser que jantar engorda. 🍊\n\nQual outro mito você quer que eu explique?",
+      "hashtags": "#mitoouverdade #nutricionistadamulher #emagrecersaudavel #reeducacaoalimentar #comidadeverdade #saudedamulher #nutricionistacascavel",
+      "conferir": ["Se concorda com 'algumas horas antes de deitar' ou prefere indicar um intervalo."],
+      "fontes": ["Consenso geral da área sobre balanço energético e sobre sono e apetite. Não cita estudo específico."]
+    },
+    {
+      "id": "04",
+      "formato": "carrossel",
+      "pilar": "Educativo · série SOP na prática",
+      "titulo": "SOP: como montar o seu prato",
+      "sugestao_data": "qualquer terça ou quinta",
+      "selo_topo": "SOP na prática",
+      "slides": [
+        {"tipo": "capa", "olho": "SOP na prática", "titulo": "SOP: como montar *o seu prato*", "sub": "Sem lista de alimentos proibidos."},
+        {"tipo": "texto", "titulo": "Por que a alimentação importa", "corpo": "A resistência à insulina é comum em quem tem síndrome dos ovários policísticos.\n\nComer de um jeito que evita grandes picos de glicose ajuda o corpo a trabalhar melhor."},
+        {"tipo": "texto", "titulo": "O que a ciência diz", "corpo": "A diretriz internacional de SOP não aponta uma dieta melhor do que as outras.\n\nO que funciona é um padrão saudável que você *consiga manter*."},
+        {"tipo": "lista", "titulo": "No prato", "itens": [
+          "<strong>Metade:</strong> legumes e verduras.",
+          "<strong>Um quarto de proteína:</strong> ovos, frango, peixe, carne ou feijão.",
+          "<strong>Um quarto de carboidrato com fibra:</strong> arroz com feijão, batata, mandioca ou aveia.",
+          "<strong>Um pouco de gordura boa:</strong> azeite, abacate ou castanhas."
+        ]},
+        {"tipo": "lista", "titulo": "Três ajustes simples", "itens": [
+          "Não fique muitas horas sem comer.",
+          "Combine a fruta com uma proteína ou uma gordura boa.",
+          "Deixe os ultraprocessados para a exceção, não para a rotina."
+        ]},
+        {"tipo": "texto", "titulo": "Importante", "corpo": "SOP não tem receita única. Exames, sintomas, rotina e objetivo mudam o plano.\n\nO diagnóstico e o tratamento são com a sua médica. O plano alimentar, com a nutricionista."},
+        {"tipo": "cta", "titulo": "Vamos montar o seu plano?", "corpo": "Atendo em Cascavel e online para todo o Brasil.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "Quem tem SOP costuma ouvir uma lista enorme do que NÃO pode comer. Corta glúten, corta lactose, corta carboidrato, corta fruta.\n\nA boa notícia: a ciência não sustenta essa lista. Não existe 'a dieta da SOP'. Existe um jeito de comer que respeita o seu corpo e que você consegue manter.\n\nEste é o primeiro post da série SOP na prática. Salva e acompanha os próximos. 🍊",
+      "hashtags": "#sop #sindromedosovariospolicisticos #sopnutricao #saudehormonal #saudedamulher #nutricionistadamulher #nutricaofeminina #nutricionistacascavel",
+      "conferir": [
+        "A divisão do prato (metade, um quarto, um quarto) é o modelo geral: ajuste se você orienta diferente.",
+        "A frase sobre a diretriz internacional de 2023 não apontar dieta superior: citei de memória, confira."
+      ],
+      "fontes": [
+        "Teede et al. International evidence-based guideline for the assessment and management of polycystic ovary syndrome, 2023 (citado de memória, a conferir).",
+        "Guia Alimentar para a População Brasileira, Ministério da Saúde, 2014 (ultraprocessados)."
+      ]
+    },
+    {
+      "id": "05",
+      "formato": "carrossel",
+      "pilar": "Educativo · emagrecimento real",
+      "titulo": "A dieta de janeiro acaba em fevereiro",
+      "sugestao_data": "entre 28/12 e 02/01",
+      "slides": [
+        {"tipo": "capa", "olho": "Ano novo", "titulo": "A dieta de janeiro *acaba em fevereiro*", "sub": "E a culpa não é sua."},
+        {"tipo": "texto", "titulo": "O ciclo que você já conhece", "corpo": "Segunda-feira: corta tudo.\n\nDuas semanas de esforço. Um deslize. *'Já que estraguei...'*\n\nE a dieta acabou."},
+        {"tipo": "texto", "titulo": "Por que acontece", "corpo": "Restrição demais aumenta a fome e a vontade justamente do que foi proibido.\n\nNão é fraqueza. É o corpo e a cabeça reagindo."},
+        {"tipo": "lista", "titulo": "O que fazer no lugar", "itens": [
+          "<strong>Uma mudança por vez,</strong> pequena o bastante para caber na sua semana.",
+          "<strong>Comida que você gosta dentro do plano,</strong> e não fora dele.",
+          "<strong>Meta de comportamento:</strong> 'almoçar sentada' ensina mais do que 'perder 5 kg'.",
+          "<strong>Plano para o dia ruim,</strong> porque ele vem."
+        ]},
+        {"tipo": "frase", "texto": "Saudável é comer de um jeito que você consegue *repetir pra sempre*."},
+        {"tipo": "cta", "titulo": "Em 2027, comece diferente", "corpo": "Atendo em Cascavel e online para todo o Brasil.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "Todo janeiro é igual: promessa, restrição, duas semanas de heroísmo e, em fevereiro, a sensação de ter falhado de novo.\n\nVocê não falhou. O método é que não foi feito para durar.\n\nSe este ano você quer fazer diferente, comece pequeno. E, se quiser companhia nesse caminho, eu estou aqui. 🍊",
+      "hashtags": "#emagrecersaudavel #reeducacaoalimentar #anonovo #dietanaofunciona #comportamentoalimentar #nutricionistadamulher #nutricionistacascavel #nutrionline",
+      "conferir": ["Se a frase final (sua, de um post antigo) pode ser reutilizada assim."],
+      "fontes": ["Orientação de comportamento alimentar, sem dado numérico. Não cita estudo."]
+    },
+    {
+      "id": "06",
+      "formato": "carrossel",
+      "pilar": "Educativo · tema em alta",
+      "titulo": "Usa caneta para emagrecer? O que muda na alimentação",
+      "sugestao_data": "qualquer terça ou quinta",
+      "slides": [
+        {"tipo": "capa", "olho": "Tirzepatida e semaglutida", "titulo": "Usa caneta para emagrecer? *Leia isto*", "sub": "O que muda na sua alimentação."},
+        {"tipo": "texto", "titulo": "Primeiro", "corpo": "Esses medicamentos são de prescrição e de acompanhamento médico.\n\nAqui a conversa é sobre comida, que continua sendo parte do tratamento."},
+        {"tipo": "texto", "titulo": "O risco de comer pouco demais", "corpo": "Com o apetite reduzido, fica fácil comer menos proteína do que o corpo precisa.\n\nE emagrecer sem cuidar disso pode significar *perder músculo* junto com a gordura."},
+        {"tipo": "lista", "titulo": "O que priorizar", "itens": [
+          "<strong>Proteína em todas as refeições,</strong> começando por ela no prato.",
+          "<strong>Fibra e água todos os dias:</strong> intestino preso é queixa comum.",
+          "<strong>Refeições menores e sem pressa,</strong> se houver enjoo.",
+          "<strong>Exercício de força,</strong> para proteger a massa muscular."
+        ]},
+        {"tipo": "texto", "titulo": "E depois?", "corpo": "O medicamento pode ter data para acabar.\n\nO hábito que você constrói durante o uso é o que fica."},
+        {"tipo": "cta", "titulo": "Em tratamento e sem saber o que comer?", "corpo": "O acompanhamento nutricional caminha junto com o do seu médico. Atendo em Cascavel e online.", "botao": "Link na bio para agendar"}
+      ],
+      "legenda": "As canetas mudaram a conversa sobre emagrecimento, e muita gente está usando sem nenhuma orientação sobre alimentação.\n\nMenos fome não significa que a comida deixou de importar. Significa que cada refeição passou a importar mais.\n\nSe você está em tratamento, converse com o seu médico e procure acompanhamento nutricional. Salva este post e manda para quem precisa ler. 🍊",
+      "hashtags": "#emagrecimento #emagrecersaudavel #massamuscular #proteina #saudedamulher #nutricionistadamulher #acompanhamentonutricional #nutricionistacascavel",
+      "conferir": [
+        "O post não indica nem contraindica medicamento: confira se a redação está confortável para você.",
+        "A afirmação sobre perda de massa muscular junto com a gordura: citei de memória, confira.",
+        "Preferi não usar nome comercial (Ozempic, Mounjaro)."
+      ],
+      "fontes": [
+        "Ensaios STEP 1 (semaglutida) e SURMOUNT-1 (tirzepatida), dados de composição corporal (citados de memória, a conferir)."
+      ]
+    },
+    {
+      "id": "07",
+      "formato": "reel",
+      "pilar": "Humanização",
+      "titulo": "A nutri também come panetone",
+      "sugestao_data": "entre 20 e 24/12",
+      "duracao": "35 a 40 segundos",
+      "gravacao": "Câmera na mão ou apoiada, você na cozinha com uma fatia de panetone. Tom leve, sorrindo. Legendas grandes na tela.",
+      "slides": [
+        {"tipo": "capa", "olho": "Dezembro", "titulo": "A nutri também come *panetone*", "sub": "E não vai compensar amanhã."}
+      ],
+      "roteiro": [
+        {"tempo": "0 a 3 s", "fala": "Sim, a nutri também come panetone.", "tela": "Você com a fatia na mão. Texto: A NUTRI TBM COME"},
+        {"tempo": "3 a 12 s", "fala": "E não, eu não vou compensar amanhã com jejum nem com treino de castigo.", "tela": "Texto: SEM COMPENSAÇÃO"},
+        {"tempo": "12 a 25 s", "fala": "Comida de festa faz parte da vida. O que muda o seu corpo é o que você faz na maior parte dos dias, não em duas noites de dezembro.", "tela": "Texto: O QUE CONTA É A MAIORIA DOS DIAS"},
+        {"tempo": "25 a 34 s", "fala": "Então come sentada, come devagar e aproveita. Dia 26 a rotina volta.", "tela": "Você dando a mordida. Texto: APROVEITA"},
+        {"tempo": "34 a 40 s", "fala": "Me conta aqui: qual é a sua comida preferida da ceia?", "tela": "Texto: E A SUA PREFERIDA?"}
+      ],
+      "legenda": "A nutri também come panetone. E rabanada. E a farofa da vó. 🍊\n\nComida de festa faz parte de uma vida saudável. O que não faz parte é a culpa e a compensação no dia seguinte.\n\nQual é a sua preferida da ceia? Me conta nos comentários.",
+      "hashtags": "#nutricionistadamulher #comersemculpa #natal #rotinasaudavel #vidasaudavel #autocuidado #nutricionistacascavel",
+      "conferir": ["Troque o panetone pelo que você realmente come nas festas, para ficar verdadeiro."],
+      "fontes": []
+    },
+    {
+      "id": "08",
+      "formato": "reel",
+      "pilar": "Educativo · mito ou verdade",
+      "titulo": "Café emagrece?",
+      "sugestao_data": "qualquer segunda",
+      "duracao": "40 segundos",
+      "gravacao": "Você com a xícara na mão, olhando para a câmera. Corte seco a cada frase.",
+      "slides": [
+        {"tipo": "capa", "olho": "Mito ou verdade", "titulo": "Café *emagrece*?", "sub": "A resposta em 40 segundos."}
+      ],
+      "roteiro": [
+        {"tempo": "0 a 3 s", "fala": "Café emagrece? Deixa eu te falar a verdade.", "tela": "Texto: CAFÉ EMAGRECE?"},
+        {"tempo": "3 a 15 s", "fala": "A cafeína aumenta um pouquinho o gasto de energia e pode dar mais disposição para treinar. Só que o efeito é pequeno.", "tela": "Texto: EFEITO PEQUENO"},
+        {"tempo": "15 a 27 s", "fala": "Sozinho, café não emagrece ninguém. E com açúcar, chantilly e xarope ele vira sobremesa.", "tela": "Texto: SOZINHO NÃO FAZ MILAGRE"},
+        {"tempo": "27 a 37 s", "fala": "Gosta de café? Toma, sem culpa e sem esperar milagre. Agora, se ele te tira o sono ou te deixa ansiosa, vale rever a quantidade e o horário.", "tela": "Texto: OLHO NO SONO E NA ANSIEDADE"},
+        {"tempo": "37 a 42 s", "fala": "Manda para aquela amiga que vive de cafezinho.", "tela": "Texto: MANDA PARA ELA"}
+      ],
+      "legenda": "Café emagrece? ☕\n\nResposta curta: sozinho, não. A cafeína tem um efeito pequeno no gasto de energia, e nenhum café substitui o conjunto da alimentação.\n\nPode tomar o seu sem culpa. Só fica de olho no sono e na ansiedade.\n\nQual mito você quer que eu explique no próximo?",
+      "hashtags": "#mitoouverdade #cafe #emagrecersaudavel #nutricionistadamulher #saudedamulher #alimentacaosaudavel #nutricionistacascavel",
+      "conferir": ["Não citei quantidade máxima de cafeína por dia. Se quiser incluir, a referência é sua."],
+      "fontes": ["Consenso geral sobre cafeína e gasto energético. Não cita estudo específico."]
+    },
+    {
+      "id": "09",
+      "formato": "reel",
+      "pilar": "Educativo · comportamento",
+      "titulo": "Exagerou na ceia? 3 coisas para o dia seguinte",
+      "sugestao_data": "26/12",
+      "duracao": "40 segundos",
+      "gravacao": "Três cenas rápidas: você tomando água e café da manhã, montando um prato comum, e caminhando ou treinando.",
+      "slides": [
+        {"tipo": "capa", "olho": "Dia 26", "titulo": "Exagerou na ceia? *3 coisas* para hoje", "sub": "Nenhuma delas é jejum."}
+      ],
+      "roteiro": [
+        {"tempo": "0 a 3 s", "fala": "Exagerou na ceia? Três coisas que eu faço no dia seguinte.", "tela": "Texto: EXAGEROU NA CEIA?"},
+        {"tempo": "3 a 12 s", "fala": "Um: tomo água e tomo café da manhã normal. Nada de jejum para compensar.", "tela": "Texto: 1. ÁGUA E CAFÉ DA MANHÃ"},
+        {"tempo": "12 a 22 s", "fala": "Dois: volto para a comida de sempre. Arroz, feijão, legumes, proteína. Sem detox e sem suco milagroso.", "tela": "Texto: 2. COMIDA DE SEMPRE"},
+        {"tempo": "22 a 31 s", "fala": "Três: me mexo porque faz bem, não para pagar o que eu comi.", "tela": "Texto: 3. MOVIMENTO SEM CASTIGO"},
+        {"tempo": "31 a 40 s", "fala": "Um dia não define nada. O que define é o que você repete. Salva para lembrar.", "tela": "Texto: O QUE DEFINE É O QUE VOCÊ REPETE"}
+      ],
+      "legenda": "Dia 26 e a consciência pesada? Respira. 🍊\n\nNada de jejum, detox ou treino de castigo. O melhor que você faz depois de um exagero é voltar para a rotina, com calma.\n\nUm dia não define nada. O que define é o que você repete.",
+      "hashtags": "#comersemculpa #detoxnaoexiste #reeducacaoalimentar #nutricionistadamulher #comportamentoalimentar #saudedamulher #nutricionistacascavel",
+      "conferir": ["Se as três orientações são as que você daria."],
+      "fontes": []
+    },
+    {
+      "id": "10",
+      "formato": "reel",
+      "pilar": "Conversão",
+      "titulo": "Como funciona a primeira consulta",
+      "sugestao_data": "primeira sexta de janeiro",
+      "duracao": "40 segundos",
+      "gravacao": "No consultório. Cenas do questionário no celular, da conversa e da entrega do plano. Sem mostrar paciente.",
+      "slides": [
+        {"tipo": "capa", "olho": "Consulta", "titulo": "Como funciona a *primeira consulta*", "sub": "Para quem nunca foi a uma nutricionista."}
+      ],
+      "roteiro": [
+        {"tempo": "0 a 3 s", "fala": "Nunca foi a uma nutricionista? Vou te mostrar como funciona comigo.", "tela": "Texto: PRIMEIRA CONSULTA"},
+        {"tempo": "3 a 12 s", "fala": "Antes da consulta, você responde um questionário sobre rotina, saúde e alimentação. Assim eu já chego te conhecendo.", "tela": "Texto: 1. PRÉ-CONSULTA"},
+        {"tempo": "12 a 24 s", "fala": "Na consulta, a gente conversa sobre a sua história, os seus exames, o que você gosta de comer e o que já tentou.", "tela": "Texto: 2. A CONVERSA"},
+        {"tempo": "24 a 34 s", "fala": "Você sai com um plano pensado para a sua vida real, e eu acompanho você no caminho.", "tela": "Texto: 3. O PLANO E O ACOMPANHAMENTO"},
+        {"tempo": "34 a 40 s", "fala": "Atendo em Cascavel e online. O link está na bio.", "tela": "Texto: LINK NA BIO"}
+      ],
+      "legenda": "Muita gente adia a consulta por não saber o que esperar. Então deixa eu te mostrar. 🍊\n\nNão tem bronca, não tem lista de proibidos e ninguém sai com dieta de gaveta. Tem conversa, escuta e um plano que cabe na sua rotina.\n\nAtendo em Cascavel e online para todo o Brasil. O link para agendar está na bio.",
+      "hashtags": "#consultanutricional #nutricionistacascavel #nutrionline #acompanhamentonutricional #nutricionistadamulher #saudedamulher #consultaonline",
+      "conferir": [
+        "Se o passo a passo (questionário, conversa, plano e acompanhamento) é mesmo o do seu atendimento hoje.",
+        "Não mostrar paciente nem resultado."
+      ],
+      "fontes": []
+    },
+    {
+      "id": "11",
+      "formato": "estatico",
+      "pilar": "Humanização · filosofia",
+      "titulo": "Frase: comer de um jeito que dá para repetir",
+      "sugestao_data": "qualquer sábado",
+      "slides": [
+        {"tipo": "frase", "texto": "Saudável é comer de um jeito que você consegue *repetir pra sempre*."}
+      ],
+      "legenda": "Se o plano só funciona enquanto você aguenta, ele não funciona. 🍊\n\nSaudável não é a dieta mais difícil. É a que cabe na sua vida, na sua mesa e no seu fim de semana.\n\nConcorda? Manda para alguém que precisa ler isso hoje.",
+      "hashtags": "#nutricionistadamulher #reeducacaoalimentar #vidasaudavel #comidadeverdade #saudedamulher #nutricionistacascavel",
+      "conferir": [],
+      "fontes": []
+    },
+    {
+      "id": "12",
+      "formato": "estatico",
+      "pilar": "Conversão",
+      "titulo": "Agenda de janeiro aberta",
+      "sugestao_data": "entre 26 e 30/12",
+      "slides": [
+        {"tipo": "capa", "olho": "Agenda 2027", "titulo": "Agenda de janeiro *aberta*", "sub": "Consultas presenciais em Cascavel e online para todo o Brasil. Link na bio."}
+      ],
+      "legenda": "A agenda de janeiro está aberta. 🍊\n\nSe 2027 é o ano de cuidar de você sem dieta maluca, vamos começar com calma e com plano.\n\nConsultas presenciais em Cascavel e online para todo o Brasil. O link para agendar está na bio.",
+      "hashtags": "#nutricionistacascavel #nutrionline #consultanutricional #acompanhamentonutricional #nutricionistadamulher #saudedamulher",
+      "conferir": ["Só poste se a agenda de janeiro estiver mesmo aberta, e a partir de qual dia."],
+      "fontes": []
+    }
+  ]
+}

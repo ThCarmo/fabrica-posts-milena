@@ -1,0 +1,24 @@
+ROTEIRO DE REEL: Como funciona a primeira consulta
+Duração alvo: 40 segundos
+
+[0 a 3 s]
+FALA: Nunca foi a uma nutricionista? Vou te mostrar como funciona comigo.
+NA TELA: Texto: PRIMEIRA CONSULTA
+
+[3 a 12 s]
+FALA: Antes da consulta, você responde um questionário sobre rotina, saúde e alimentação. Assim eu já chego te conhecendo.
+NA TELA: Texto: 1. PRÉ-CONSULTA
+
+[12 a 24 s]
+FALA: Na consulta, a gente conversa sobre a sua história, os seus exames, o que você gosta de comer e o que já tentou.
+NA TELA: Texto: 2. A CONVERSA
+
+[24 a 34 s]
+FALA: Você sai com um plano pensado para a sua vida real, e eu acompanho você no caminho.
+NA TELA: Texto: 3. O PLANO E O ACOMPANHAMENTO
+
+[34 a 40 s]
+FALA: Atendo em Cascavel e online. O link está na bio.
+NA TELA: Texto: LINK NA BIO
+
+COMO GRAVAR: No consultório. Cenas do questionário no celular, da conversa e da entrega do plano. Sem mostrar paciente.

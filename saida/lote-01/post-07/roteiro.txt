@@ -1,0 +1,24 @@
+ROTEIRO DE REEL: A nutri também come panetone
+Duração alvo: 35 a 40 segundos
+
+[0 a 3 s]
+FALA: Sim, a nutri também come panetone.
+NA TELA: Você com a fatia na mão. Texto: A NUTRI TBM COME
+
+[3 a 12 s]
+FALA: E não, eu não vou compensar amanhã com jejum nem com treino de castigo.
+NA TELA: Texto: SEM COMPENSAÇÃO
+
+[12 a 25 s]
+FALA: Comida de festa faz parte da vida. O que muda o seu corpo é o que você faz na maior parte dos dias, não em duas noites de dezembro.
+NA TELA: Texto: O QUE CONTA É A MAIORIA DOS DIAS
+
+[25 a 34 s]
+FALA: Então come sentada, come devagar e aproveita. Dia 26 a rotina volta.
+NA TELA: Você dando a mordida. Texto: APROVEITA
+
+[34 a 40 s]
+FALA: Me conta aqui: qual é a sua comida preferida da ceia?
+NA TELA: Texto: E A SUA PREFERIDA?
+
+COMO GRAVAR: Câmera na mão ou apoiada, você na cozinha com uma fatia de panetone. Tom leve, sorrindo. Legendas grandes na tela.

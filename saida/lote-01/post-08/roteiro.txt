@@ -1,0 +1,24 @@
+ROTEIRO DE REEL: Café emagrece?
+Duração alvo: 40 segundos
+
+[0 a 3 s]
+FALA: Café emagrece? Deixa eu te falar a verdade.
+NA TELA: Texto: CAFÉ EMAGRECE?
+
+[3 a 15 s]
+FALA: A cafeína aumenta um pouquinho o gasto de energia e pode dar mais disposição para treinar. Só que o efeito é pequeno.
+NA TELA: Texto: EFEITO PEQUENO
+
+[15 a 27 s]
+FALA: Sozinho, café não emagrece ninguém. E com açúcar, chantilly e xarope ele vira sobremesa.
+NA TELA: Texto: SOZINHO NÃO FAZ MILAGRE
+
+[27 a 37 s]
+FALA: Gosta de café? Toma, sem culpa e sem esperar milagre. Agora, se ele te tira o sono ou te deixa ansiosa, vale rever a quantidade e o horário.
+NA TELA: Texto: OLHO NO SONO E NA ANSIEDADE
+
+[37 a 42 s]
+FALA: Manda para aquela amiga que vive de cafezinho.
+NA TELA: Texto: MANDA PARA ELA
+
+COMO GRAVAR: Você com a xícara na mão, olhando para a câmera. Corte seco a cada frase.

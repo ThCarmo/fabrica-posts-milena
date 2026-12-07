@@ -1,0 +1,24 @@
+ROTEIRO DE REEL: Exagerou na ceia? 3 coisas para o dia seguinte
+Duração alvo: 40 segundos
+
+[0 a 3 s]
+FALA: Exagerou na ceia? Três coisas que eu faço no dia seguinte.
+NA TELA: Texto: EXAGEROU NA CEIA?
+
+[3 a 12 s]
+FALA: Um: tomo água e tomo café da manhã normal. Nada de jejum para compensar.
+NA TELA: Texto: 1. ÁGUA E CAFÉ DA MANHÃ
+
+[12 a 22 s]
+FALA: Dois: volto para a comida de sempre. Arroz, feijão, legumes, proteína. Sem detox e sem suco milagroso.
+NA TELA: Texto: 2. COMIDA DE SEMPRE
+
+[22 a 31 s]
+FALA: Três: me mexo porque faz bem, não para pagar o que eu comi.
+NA TELA: Texto: 3. MOVIMENTO SEM CASTIGO
+
+[31 a 40 s]
+FALA: Um dia não define nada. O que define é o que você repete. Salva para lembrar.
+NA TELA: Texto: O QUE DEFINE É O QUE VOCÊ REPETE
+
+COMO GRAVAR: Três cenas rápidas: você tomando água e café da manhã, montando um prato comum, e caminhando ou treinando.
